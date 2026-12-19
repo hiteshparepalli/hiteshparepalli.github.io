@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="82%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect width="1200" height="630" fill="url(#glow1)" />
+  <g stroke="#1e293b" stroke-width="1" opacity="0.45">
+    <path d="M0 120H1200M0 240H1200M0 360H1200M0 480H1200" />
+    <path d="M160 0V630M320 0V630M480 0V630M640 0V630M800 0V630M960 0V630" />
+  </g>
+  <rect x="80" y="96" width="290" height="42" rx="21" fill="#1e293b" stroke="#334155" />
+  <text x="104" y="123" font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="#a5b4fc">hiteshparepalli.github.io</text>
+  <text x="80" y="242" font-family="system-ui, sans-serif" font-size="68" font-weight="800" fill="#f8fafc">Pavan Hitesh Parepalli</text>
+  <text x="80" y="308" font-family="system-ui, sans-serif" font-size="32" font-weight="600" fill="url(#accent)">Lead QA Automation Architect &amp; AI Forward Deployed Engineer</text>
+  <text x="80" y="378" font-family="system-ui, sans-serif" font-size="24" fill="#94a3b8">13+ Years  •  DBS Bank  •  Wells Fargo  •  Verizon  •  Singapore</text>
+  <g transform="translate(80, 446)">
+    <rect width="310" height="90" rx="14" fill="#0f172a" stroke="#334155" />
+    <text x="26" y="38" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Aegis Platform</text>
+    <text x="26" y="68" font-family="system-ui, sans-serif" font-size="17" fill="#94a3b8">Spring Boot 3.5 • React 19 • pg_trgm</text>
+    <rect x="334" width="320" height="90" rx="14" fill="#0f172a" stroke="#334155" />
+    <text x="360" y="38" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">aegis-framework</text>
+    <text x="360" y="68" font-family="system-ui, sans-serif" font-size="17" fill="#94a3b8">Playwright • Cucumber 7 • HttpClient 5</text>
+    <rect x="678" width="362" height="90" rx="14" fill="#0f172a" stroke="#334155" />
+    <text x="704" y="38" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#34d399">Closed-Loop Integration</text>
+    <text x="704" y="68" font-family="system-ui, sans-serif" font-size="17" fill="#94a3b8">OpenAPI 3.0.3 • SHA-256 Token Auth</text>
+  </g>
+</svg>

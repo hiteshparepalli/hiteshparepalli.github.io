@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ArrowDownRight, Cpu, Layers, Mail, MapPin } from 'lucide-react';
+import { Activity, ArrowDownRight, Cpu, Layers, Mail, MapPin } from 'lucide-react';
 import { Navbar } from './components/Navbar';
 import { TestingLeadershipSection } from './components/TestingLeadershipSection';
 import { EnterpriseSolutionsSection } from './components/EnterpriseSolutionsSection';
@@ -92,6 +92,13 @@ export default function App() {
                 >
                   <Layers className="h-4 w-4" />
                   Aegis Platform
+                </a>
+                <a
+                  href="#sre-unified-quality-app"
+                  className="inline-flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-5 py-2.5 text-sm font-semibold text-emerald-800 transition-colors hover:bg-emerald-100 dark:border-emerald-500/40 dark:bg-emerald-500/10 dark:text-emerald-300 dark:hover:bg-emerald-500/20"
+                >
+                  <Activity className="h-4 w-4" />
+                  SRE App
                 </a>
                 <a
                   href="#contact"

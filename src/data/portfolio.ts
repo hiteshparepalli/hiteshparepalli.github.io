@@ -202,7 +202,7 @@ export const ENTERPRISE_ACCELERATORS: AcceleratorItem[] = [
     companyContext: 'DBS Bank — Replatforming War-Room',
     description:
       'Co-designed side-by-side comparison analytics allowing engineering and compliance teams to verify accuracy and throughput at scale.',
-    stack: ['Angular', 'Spring Boot', 'Volume Analytics', 'Data Integrity', 'Compliance QA'],
+    stack: ['Angular', 'Spring Boot', 'Python', 'Volume Analytics', 'Data Integrity', 'Compliance QA'],
   },
   {
     title: 'Internal Automation CLI (Gemini CLI)',
@@ -826,6 +826,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
       'Java 21',
       'Spring Boot 3.5',
       'Spring Security (JWT & RBAC)',
+      'Python',
       'React 19',
       'Angular',
       'TypeScript',

@@ -27,13 +27,13 @@
   <text x="80" y="378" font-family="system-ui, sans-serif" font-size="24" fill="#94a3b8">13+ Years  •  DBS Bank  •  Wells Fargo  •  Verizon  •  Singapore</text>
   <g transform="translate(80, 446)">
     <rect width="310" height="90" rx="14" fill="#0f172a" stroke="#334155" />
-    <text x="26" y="38" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Aegis Platform</text>
-    <text x="26" y="68" font-family="system-ui, sans-serif" font-size="17" fill="#94a3b8">Spring Boot 3.5 • React 19 • pg_trgm</text>
-    <rect x="334" width="320" height="90" rx="14" fill="#0f172a" stroke="#334155" />
-    <text x="360" y="38" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">aegis-framework</text>
-    <text x="360" y="68" font-family="system-ui, sans-serif" font-size="17" fill="#94a3b8">Playwright • Cucumber 7 • HttpClient 5</text>
-    <rect x="678" width="362" height="90" rx="14" fill="#0f172a" stroke="#334155" />
-    <text x="704" y="38" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#34d399">Closed-Loop Integration</text>
-    <text x="704" y="68" font-family="system-ui, sans-serif" font-size="17" fill="#94a3b8">OpenAPI 3.0.3 • SHA-256 Token Auth</text>
+    <text x="26" y="38" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">AegisFramework</text>
+    <text x="26" y="68" font-family="system-ui, sans-serif" font-size="17" fill="#94a3b8">Playwright • Cucumber 7 • HttpClient 5</text>
+    <rect x="334" width="356" height="90" rx="14" fill="#0f172a" stroke="#334155" />
+    <text x="360" y="38" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#34d399">SRE Unified Quality App</text>
+    <text x="360" y="68" font-family="system-ui, sans-serif" font-size="17" fill="#94a3b8">DRE • STLC / SDLC • DORA Metrics</text>
+    <rect x="714" width="326" height="90" rx="14" fill="#0f172a" stroke="#334155" />
+    <text x="740" y="38" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Aegis Platform</text>
+    <text x="740" y="68" font-family="system-ui, sans-serif" font-size="17" fill="#94a3b8">Spring Boot 3.5 • React 19 • pg_trgm</text>
   </g>
 </svg>

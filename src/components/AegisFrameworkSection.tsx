@@ -31,7 +31,7 @@ export function AegisFrameworkSection() {
               </span>
             </div>
             <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-white">
-              aegis-framework — Enterprise Automation Library
+              AegisFramework — Enterprise Automation Library
             </h2>
             <p className="mt-3 text-base leading-relaxed text-slate-600 dark:text-slate-400">
               A reusable Maven multi-module Java library (<code className="text-xs font-semibold text-cyan-700 dark:text-cyan-300">aegis-core</code> +{' '}
@@ -82,7 +82,7 @@ export function AegisFrameworkSection() {
         {/* Interactive Code Showcase */}
         <div className="mt-10 overflow-hidden rounded-2xl border border-slate-200 bg-slate-950 shadow-sm dark:border-slate-800">
           <div className="flex flex-col gap-3 border-b border-slate-800 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:px-5">
-            <div className="flex flex-wrap items-center gap-1.5" role="tablist" aria-label="aegis-framework code examples">
+            <div className="flex flex-wrap items-center gap-1.5" role="tablist" aria-label="AegisFramework code examples">
               {FRAMEWORK_CODE_TABS.map((tab) => {
                 const isActive = tab.id === activeTabId;
                 return (

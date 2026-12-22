@@ -8,7 +8,7 @@ export interface EcosystemStep {
   id: string;
   step: string;
   title: string;
-  system: 'Aegis Platform' | 'aegis-framework' | 'OpenAPI Contract';
+  system: 'Aegis Platform' | 'AegisFramework' | 'OpenAPI Contract';
   shortDesc: string;
   detail: string;
   endpointOrClass: string;
@@ -102,7 +102,7 @@ export const PROFILE = {
   summary:
     'Over 13 years leading enterprise QA automation, end-to-end testing activities, and cross-country onshore–offshore teams across Banking, FinTech, and Telecom — building reliable release governance and high-coverage quality gates.',
   subSummary:
-    'Beyond strategy and delivery leadership, I operate as a hands-on AI Forward Deployed Engineer designing enterprise solutions that make testing effortless: reusable frameworks like aegis-framework, AI-assisted platforms like Aegis, custom emulators, synthetic data generators, and zero-code tools.',
+    'Beyond strategy and delivery leadership, I operate as a hands-on AI Forward Deployed Engineer designing enterprise solutions that make testing effortless: reusable frameworks like AegisFramework, AI-assisted platforms like Aegis, custom emulators, synthetic data generators, and zero-code tools.',
   education: {
     degree: 'Bachelor of Technology (B.Tech) — Electronics & Communication Engineering',
     institution: 'Jawaharlal Nehru Technological University (JNTU)',
@@ -130,7 +130,7 @@ export const IMPACT_METRICS: MetricItem[] = [
   {
     value: '50% faster',
     label: 'UAT Turnaround',
-    detail: 'Business-readable BDD acceptance suites & automated user sign-offs',
+    detail: 'Business-readable BDD acceptance suites & synthetic data pipelines enabling faster release sign-offs',
   },
 ];
 
@@ -261,8 +261,8 @@ export const SRE_UNIFIED_QUALITY_APP = {
       title: 'Agile, STLC, SDLC & DORA Metrics',
       subtitle: 'Sprint Hygiene & Engineering Performance',
       points: [
-        'Agile Trend Charts: Issues pulled over to next sprint & Team Velocity',
-        'Requirement Defects (story requirement changes after sprint start) & un-groomed (No Grooming) stories',
+        'Agile Trend Charts: Issues pulled over to the next sprint & Team Velocity',
+        'Requirement Defects (story changes after sprint start) & un-groomed (No Grooming) stories',
         'Repository-wise Unit Coverage breakdown across services',
         'DevOps Research and Assessment (DORA) metrics & historical trends',
       ],
@@ -369,10 +369,10 @@ Feature: Watchlist Screening Status Validation
     id: 'automation',
     step: '03',
     title: 'Automation',
-    system: 'aegis-framework',
+    system: 'AegisFramework',
     shortDesc: 'External Playwright framework built to ease automation',
     detail:
-      'Sits directly between BDD Scenario Design and Test Execution. Currently powered by the external aegis-framework built on Playwright to simplify end-to-end UI, REST API, SQL database, and AWS S3 automation — giving teams a fluent Java DSL, zero Cucumber hook boilerplate, and reusable cross-layer steps (covered in detail in the aegis-framework section below).',
+      'Sits directly between BDD Scenario Design and Test Execution. Currently powered by the external AegisFramework built on Playwright to simplify end-to-end UI, REST API, SQL database, and AWS S3 automation — giving teams a fluent Java DSL, zero Cucumber hook boilerplate, and reusable cross-layer steps (covered in detail in the AegisFramework section below).',
     endpointOrClass: 'aegis-core (Playwright · Cucumber 7 · JUnit 5 · HttpClient 5)',
     payloadTitle: 'Zero-Hook Automation Wiring',
     payload: `@Suite
@@ -386,7 +386,7 @@ Feature: Watchlist Screening Status Validation
 )
 public class TestRunner {}`,
     interviewerNote:
-      'Decoupling automation into a standalone reusable library keeps the execution layer clean — teams can run aegis-framework in CI or locally without tying scripts to the UI app.',
+      'Decoupling automation into a standalone reusable library keeps the execution layer clean — teams can run AegisFramework in CI or locally without tying scripts to the UI app.',
   },
   {
     id: 'execute',
@@ -395,7 +395,7 @@ public class TestRunner {}`,
     system: 'OpenAPI Contract',
     shortDesc: 'Live token-posted runs, Jira sync & last-5 history',
     detail:
-      'Executes designed scenarios either manually directly in Aegis (storing results and syncing back to Jira if needed) or automatically via external frameworks like aegis-framework connecting with a dedicated Execution Token to post live results. Once finished, testers can create tests back into Jira / In-House as needed. Every test result displays its history from the last five executions so teams immediately see when a failure started or if it fails every release.',
+      'Executes designed scenarios either manually directly in Aegis (storing results and syncing back to Jira if needed) or automatically via external frameworks like AegisFramework connecting with a dedicated Execution Token to post live results. Once finished, testers can create tests back into Jira / In-House as needed. Every test result displays its history from the last five executions so teams immediately see when a failure started or if it fails every release.',
     endpointOrClass: 'Manual Execution + /api/v1/external/** (Bearer aegis_tok_...)',
     payloadTitle: 'Live External Result + Last-5 History',
     payload: `// Manual: Record directly in Aegis & sync back to Jira
@@ -435,9 +435,9 @@ export const AEGIS_PLATFORM_CAPABILITIES: CapabilityItem[] = [
       'Structured release test planning linking requirements, historical defect intelligence, and rich-text strategy authoring.',
     points: [
       'Fix Version scope loader supporting both in-house items and external Jira sync',
-      'Top-10 Summary NLP Similarity Search with % weightage & selectable context',
-      'Per-issue and consolidated AI test strategy generation with Tiptap rich-text editor',
-      'New-tab Issue Details drill-down with mandatory Story/Bug enforcement',
+      'Top-10 Summary NLP Similarity Search surfacing past similar stories & defects',
+      'Fixed LLM prompts generating Change Background, Positive, Negative & Edge Case scenarios',
+      'Tiptap rich-text editor & new-tab Issue Details drill-down with mandatory Story/Bug checks',
     ],
   },
   {
@@ -446,9 +446,9 @@ export const AEGIS_PLATFORM_CAPABILITIES: CapabilityItem[] = [
     description:
       'End-to-end repository and drill-down workflow turning release scope into clean, traceable Gherkin scenarios.',
     points: [
-      'Release → Issues → Test Cases drill-down with Parent Key faceted filtering',
-      'Editable per-issue .feature drafts automatically tagged @<PARENT_KEY>',
-      'Save to Test Design Only or publish directly to Work Items / Jira',
+      'Feeds BDD prompt + requirement + planned & approved RTA into scenario generation',
+      'Release → Issues → Test Cases drill-down with Parent Key filtering & @<PARENT_KEY> tags',
+      'Save to Test Design Only, add to Execution (Manual), or publish to Work Items / Jira',
       'Source-aware 3-choice bulk deletion & one-click Create Execution handoff',
     ],
   },
@@ -472,7 +472,7 @@ export const AEGIS_PLATFORM_CAPABILITIES: CapabilityItem[] = [
     points: [
       'Built-in interactive HTML API Playbook for testing live token workflows',
       'Downloadable OpenAPI 3.0.3 specification (aegis-external-execution-openapi.json)',
-      'Multi-language integration samples for aegis-framework, Playwright, JUnit & CI',
+      'Multi-language integration samples for AegisFramework, Playwright, JUnit & CI',
       'Stateless CORS configuration scoped specifically to /api/v1/external/**',
     ],
   },
@@ -741,11 +741,11 @@ export const EXPERIENCE_TIMELINE: ExperienceItem[] = [
     role: 'Senior Associate – Full-Stack QA & Automation Lead',
     domain: 'Sanctions & Watchlist Filtering · SRE Quality Engineering',
     highlights: [
-      'Architected and shipped an enterprise SRE Unified Quality Web Application (Java Spring Boot + Angular) integrating Jira, Jenkins, SonarQube, and I Champ to track Defect Removal Efficiency (DRE), coverage, and squad velocity.',
+      'Architected and shipped an enterprise SRE Unified Quality Web Application (Java Spring Boot + Angular, used across Hyderabad and Singapore teams) integrating Jira, Jenkins, SonarQube, and I Champ to track Defect Removal Efficiency (DRE), release trends, coverage, unit tests, DORA metrics, and squad velocity.',
       'Developed an IBM MQ Push Utility for MX/MT messages alongside a high-volume synthetic data generator producing over 1,000,000 records for resilience and load validation.',
       'Standardized enterprise BDD automation frameworks (Java, Selenium, Cucumber), cutting manual regression cycles from days to hours, and resolved DB connection bottlenecks via JMeter profiling.',
     ],
-    tags: ['Spring Boot', 'Angular', 'IBM MQ', 'SRE Quality Metrics', 'Cucumber BDD', 'SonarQube', 'JMeter'],
+    tags: ['Spring Boot', 'Angular', 'IBM MQ', 'SRE Quality Metrics', 'DORA', 'Cucumber BDD', 'SonarQube', 'JMeter'],
   },
   {
     period: 'Aug 2015 – Feb 2018',
@@ -779,7 +779,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
     title: 'Test Automation & Performance',
     description: 'Reusable frameworks spanning UI, API, DB, cloud storage & load.',
     items: [
-      'aegis-framework',
+      'AegisFramework',
       'Playwright (Java)',
       'Cucumber 7 BDD',
       'JUnit 5 & Failsafe',
@@ -801,6 +801,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
       'Test Strategy & RTA',
       'Automated UAT & Sign-Off',
       'Defect Removal Efficiency (DRE)',
+      'DORA Metrics (Speed & Stability)',
       'Estimation & Resource Planning',
       'Shift-Left CI/CD Quality Gates',
     ],

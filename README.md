@@ -1,8 +1,8 @@
 # hiteshparepalli.github.io
 
-Personal engineering portfolio for **Pavan Hitesh Parepalli** — *Lead QA Automation Architect & AI Forward Deployed Engineer*, highlighting testing leadership, cross-country onshore–offshore delivery, enterprise test solutions (**`aegis-framework`**, **Aegis Platform**, emulators, synthetic data generators, and zero-code tooling), and 13+ years of FinTech/Quality Engineering experience.
+Personal engineering portfolio for **Pavan Hitesh Parepalli** — *Lead QA Automation Architect & AI Forward Deployed Engineer*, highlighting testing leadership, cross-country onshore–offshore delivery, enterprise test solutions (**`AegisFramework`**, **SRE Unified Quality App**, **Aegis Platform**, emulators, synthetic data generators, and zero-code tooling), and 13+ years of FinTech/Quality Engineering experience.
 
-Live URL (once published): `https://hiteshparepalli.github.io`
+Live URL: `https://hiteshparepalli.github.io`
 
 ## Stack
 

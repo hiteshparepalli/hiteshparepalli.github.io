@@ -5,7 +5,7 @@ import { ECOSYSTEM_STEPS } from '../data/portfolio';
 const SYSTEM_BADGE_STYLES: Record<string, string> = {
   'Aegis Platform':
     'bg-indigo-50 text-indigo-700 border-indigo-200 dark:bg-indigo-500/15 dark:text-indigo-300 dark:border-indigo-500/30',
-  'aegis-framework':
+  'AegisFramework':
     'bg-cyan-50 text-cyan-700 border-cyan-200 dark:bg-cyan-500/15 dark:text-cyan-300 dark:border-cyan-500/30',
   'OpenAPI Contract':
     'bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-500/15 dark:text-emerald-300 dark:border-emerald-500/30',
@@ -27,13 +27,13 @@ export function EcosystemExplorer() {
             Closed-Loop Quality Ecosystem
           </div>
           <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-white">
-            How Aegis Platform &amp; aegis-framework Work Together
+            How Aegis Platform &amp; AegisFramework Work Together
           </h2>
           <p className="mt-3 text-base leading-relaxed text-slate-600 dark:text-slate-400">
             An end-to-end delivery loop from release planning to live execution visibility:{' '}
             <strong className="font-semibold text-slate-900 dark:text-slate-200">RTA</strong> feeds{' '}
             <strong className="font-semibold text-slate-900 dark:text-slate-200">BDD Scenario Design</strong>, automated
-            via <strong className="font-semibold text-slate-900 dark:text-slate-200">aegis-framework</strong>, and
+            via <strong className="font-semibold text-slate-900 dark:text-slate-200">AegisFramework</strong>, and
             executed manually or live over token-authenticated APIs with last-5 execution history. Click any stage to
             inspect the workflow.
           </p>

@@ -84,7 +84,7 @@ export default function App() {
                   className="inline-flex items-center gap-2 rounded-xl border border-cyan-300 bg-cyan-50 px-5 py-2.5 text-sm font-semibold text-cyan-800 transition-colors hover:bg-cyan-100 dark:border-cyan-500/40 dark:bg-cyan-500/10 dark:text-cyan-300 dark:hover:bg-cyan-500/20"
                 >
                   <Cpu className="h-4 w-4" />
-                  aegis-framework
+                  AegisFramework
                 </a>
                 <a
                   href="#aegis-platform"

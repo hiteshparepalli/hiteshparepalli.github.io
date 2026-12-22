@@ -30,15 +30,17 @@ export function EcosystemExplorer() {
             How Aegis Platform &amp; aegis-framework Work Together
           </h2>
           <p className="mt-3 text-base leading-relaxed text-slate-600 dark:text-slate-400">
-            Rather than building isolated test scripts or standalone demos, I designed an end-to-end quality ecosystem:
-            AI-assisted planning and BDD design in <strong className="font-semibold text-slate-900 dark:text-slate-200">Aegis Platform</strong>{' '}
-            connects directly to <strong className="font-semibold text-slate-900 dark:text-slate-200">aegis-framework</strong>{' '}
-            over a scoped, SHA-256 token-bound OpenAPI 3.0.3 contract. Click any stage below to inspect the architecture.
+            An end-to-end delivery loop from release planning to live execution visibility:{' '}
+            <strong className="font-semibold text-slate-900 dark:text-slate-200">RTA</strong> feeds{' '}
+            <strong className="font-semibold text-slate-900 dark:text-slate-200">BDD Scenario Design</strong>, automated
+            via <strong className="font-semibold text-slate-900 dark:text-slate-200">aegis-framework</strong>, and
+            executed manually or live over token-authenticated APIs with last-5 execution history. Click any stage to
+            inspect the workflow.
           </p>
         </div>
 
-        {/* Interactive 6-step pipeline */}
-        <div className="mt-10 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-6">
+        {/* Interactive 4-step pipeline */}
+        <div className="mt-10 grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
           {ECOSYSTEM_STEPS.map((step, index) => {
             const isActive = step.id === activeId;
             return (
@@ -100,7 +102,7 @@ export function EcosystemExplorer() {
                 </p>
 
                 <div className="mt-5 flex items-start gap-2.5 rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2.5 dark:border-slate-800 dark:bg-slate-950/70">
-                  {activeStep.id === 'token' ? (
+                  {activeStep.id === 'execute' ? (
                     <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-emerald-500" />
                   ) : (
                     <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-indigo-500" />

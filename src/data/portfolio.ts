@@ -74,6 +74,23 @@ export interface AcceleratorItem {
   stack: string[];
 }
 
+export interface TelemetryGroup {
+  title: string;
+  subtitle: string;
+  points: string[];
+}
+
+export interface DoraMetric {
+  name: string;
+  dimension: 'Speed' | 'Stability';
+  description: string;
+}
+
+export interface LeaderUsage {
+  role: string;
+  focus: string;
+}
+
 export const PROFILE = {
   name: 'Pavan Hitesh Parepalli',
   monogram: 'PH',
@@ -177,7 +194,7 @@ export const ENTERPRISE_ACCELERATORS: AcceleratorItem[] = [
     companyContext: 'DBS Bank — Sanctions & Volume QA',
     description:
       'Synthesized realistic ISO 20022 (MX) and SWIFT (MT) messages at scale for robust volume, stress, and watchlist filtering validation.',
-    stack: ['ISO 20022', 'SWIFT MT', 'Synthetic Data', 'JMeter'],
+    stack: ['ISO 20022', 'SWIFT MT', 'Synthetic Data', 'JMeter', 'IBM MQ'],
   },
   {
     title: 'Back-Testing Volume Comparison Engine',
@@ -185,7 +202,7 @@ export const ENTERPRISE_ACCELERATORS: AcceleratorItem[] = [
     companyContext: 'DBS Bank — Replatforming War-Room',
     description:
       'Co-designed side-by-side comparison analytics allowing engineering and compliance teams to verify accuracy and throughput at scale.',
-    stack: ['Volume Analytics', 'Data Integrity', 'Compliance QA'],
+    stack: ['Angular', 'Spring Boot', 'Volume Analytics', 'Data Integrity', 'Compliance QA'],
   },
   {
     title: 'Internal Automation CLI (Gemini CLI)',
@@ -196,12 +213,12 @@ export const ENTERPRISE_ACCELERATORS: AcceleratorItem[] = [
     stack: ['Gemini CLI', 'GenAI', 'Playwright Java', 'Migration'],
   },
   {
-    title: 'SRE Unified Quality App & IBM MQ Utility',
-    impact: 'Real-Time DRE & Velocity',
-    companyContext: 'DBS Bank — Hyderabad',
+    title: 'IBM MQ Push Utility',
+    impact: 'Direct Queue Injection',
+    companyContext: 'DBS Bank — Sanctions & Messaging QA',
     description:
-      'Integrated Jira, Jenkins, SonarQube, and I Champ for centralized quality telemetry alongside direct IBM MQ message injection for MX/MT testing.',
-    stack: ['Spring Boot', 'Angular', 'IBM MQ', 'SonarQube'],
+      'Built a dedicated utility for direct MX/MT message queue injection and end-to-end validation of sanctions screening and watchlist matching engines.',
+    stack: ['IBM MQ', 'ISO 20022 MX', 'SWIFT MT', 'Java'],
   },
   {
     title: '"Zero-Code" Web App & Automation Framework',
@@ -213,77 +230,151 @@ export const ENTERPRISE_ACCELERATORS: AcceleratorItem[] = [
   },
 ];
 
+export const SRE_UNIFIED_QUALITY_APP = {
+  title: 'SRE Unified Quality App',
+  impact: 'Centralized STLC & SDLC Telemetry',
+  companyContext: 'DBS Bank — Hyderabad & Singapore',
+  description:
+    'A centralized full-stack telemetry platform giving engineering, QA, and leadership unified visibility across applications, platforms, and departments — spanning current-year and past-year release health, agile delivery hygiene, repository unit coverage, and DORA performance.',
+  stack: ['Spring Boot', 'Angular', 'Jira', 'Jenkins', 'SonarQube', 'I Champ', 'DORA'],
+  groups: [
+    {
+      title: 'Centralized Telemetry (Current & Past Year)',
+      subtitle: 'Application Level · Grouped by Platform / Department',
+      points: [
+        'Stories Released, Test & Automation Coverage, Defects Found, and Impacted User Stories',
+        'Orphan User Stories without Test Cases across both SIT and UAT phases',
+        'Production / Product Defects tracked alongside Manual & Automation Regression results',
+        'Roll-up views at Application level, grouped cleanly by Platform or Department',
+      ],
+    },
+    {
+      title: 'Application Quality & Release Trends',
+      subtitle: 'Release-over-Release Diagnostics',
+      points: [
+        'Application-level DRE (Defect Removal Efficiency) tracking',
+        'Trend Chart: User Stories vs. Test Cases and Defect Count for every release',
+        'Regression Trend comparing execution stability across each release cycle',
+      ],
+    },
+    {
+      title: 'Agile, STLC, SDLC & DORA Metrics',
+      subtitle: 'Sprint Hygiene & Engineering Performance',
+      points: [
+        'Agile Trend Charts: Issues pulled over to next sprint & Team Velocity',
+        'Requirement Defects (story requirement changes after sprint start) & un-groomed (No Grooming) stories',
+        'Repository-wise Unit Coverage breakdown across services',
+        'DevOps Research and Assessment (DORA) metrics & historical trends',
+      ],
+    },
+  ] as TelemetryGroup[],
+  impactStory:
+    'Built by unifying Jira, Jenkins, SonarQube, and I Champ data feeds into one automated Spring Boot + Angular telemetry platform — eliminating manual spreadsheet reporting and turning every release cycle into measurable evidence. By flagging orphan stories in SIT/UAT early, tracking manual vs. automated regression gaps, and monitoring DRE before sign-off, teams systematically drove automation coverage toward 98% while significantly reducing production defects.',
+  leaderUsage: [
+    {
+      role: 'Engineering & QA Managers',
+      focus:
+        'Benchmark DRE, production defect leakage, and repo-wise unit coverage across applications to spot systemic quality debt and direct automation investment where risk is highest.',
+    },
+    {
+      role: 'Platform Leads',
+      focus:
+        'View Department/Platform roll-ups comparing release trends, regression stability, and DORA health to improve application resilience, deployment confidence, and engineering standards.',
+    },
+    {
+      role: 'Delivery Leads & Scrum Masters',
+      focus:
+        'Use sprint carryover, late requirement defects, un-groomed (No Grooming) story counts, and team velocity trends to coach squads, protect sprint scope, and improve team performance.',
+    },
+  ] as LeaderUsage[],
+  doraSummary:
+    'Tracks all four DevOps Research and Assessment (DORA) metrics over time so teams can balance delivery speed with production stability — accelerating releases without trading away quality.',
+  doraMetrics: [
+    {
+      name: 'Deployment Frequency',
+      dimension: 'Speed',
+      description:
+        'Measures how often releases reach production, helping teams favor smaller, lower-risk deployments over large batched releases.',
+    },
+    {
+      name: 'Lead Time for Changes',
+      dimension: 'Speed',
+      description:
+        'Tracks elapsed time from code commit to production, exposing CI/CD, review, and testing bottlenecks slowing delivery.',
+    },
+    {
+      name: 'Change Failure Rate',
+      dimension: 'Stability',
+      description:
+        'Monitors the percentage of deployments causing incidents or rollbacks, ensuring higher velocity does not increase production defects.',
+    },
+    {
+      name: 'Failed Deployment Recovery Time',
+      dimension: 'Stability',
+      description:
+        'Measures how quickly teams restore service after a failed deployment, quantifying rollback readiness and operational resilience.',
+    },
+  ] as DoraMetric[],
+};
+
 export const ECOSYSTEM_STEPS: EcosystemStep[] = [
   {
-    id: 'plan',
+    id: 'rta',
     step: '01',
-    title: 'Plan Release (RTA)',
+    title: 'RTA: Release Test Approach',
     system: 'Aegis Platform',
-    shortDesc: 'Fix Version scoping + pg_trgm similarity search',
+    shortDesc: 'Past similar stories/defects + AI release test guidance',
     detail:
-      'Engineers load stories and bugs from In-House Work Items or synced Jira Fix Versions into a Release Test Approach workspace. PostgreSQL pg_trgm trigram matching ranks the Top-10 historically similar issues with percentage weightage to inform AI-assisted test strategy generation.',
-    endpointOrClass: 'RtaService + SimilaritySearchService (pg_trgm)',
-    payloadTitle: 'RTA Scope & Similarity',
-    payload: `GET /api/v1/projects/{id}/rta/{rtaId}
-// Matches Fix Version issues against historical backlog
-// Surfaces Top-10 NLP similarity scores (% weightage)
-// Generates per-issue + consolidated strategy via LLM`,
+      'Helps testers plan testing for any User Story, Bug, or issue in the planned Fix Version by surfacing past similar stories and defects that were previously developed and tested — so the team knows prior changes and amendments before testing starts. That historical context plus the current story/bug details are fed to the AI (LLM) using fixed prompts to produce actionable release test guidance covering Change Background, Positive, Negative, and Edge Case high-level scenarios.',
+    endpointOrClass: 'RtaService + SimilaritySearchService (pg_trgm) + Fixed LLM Prompts',
+    payloadTitle: 'RTA Prompt Inputs & AI Output',
+    payload: `// Inputs fed to AI (LLM) with fixed RTA prompt:
+//   1. Current User Story / Bug details (planned Fix Version)
+//   2. Past similar stories & defects developed and tested
+//      (prior changes & amendments ranked via pg_trgm)
+
+// Structured Release Test Approach output:
+//   • Background of the change (if any)
+//   • Positive high-level scenarios
+//   • Negative high-level scenarios
+//   • Edge Case high-level scenarios`,
     interviewerNote:
-      'Instead of calling an external vector DB for small/medium backlogs, PostgreSQL pg_trgm gives fast, indexable similarity scoring with zero extra infrastructure cost.',
+      'Grounding the LLM in past similar stories and defects prevents generic test advice and highlights historical regressions or amendments specific to the feature area.',
   },
   {
     id: 'design',
     step: '02',
     title: 'Design BDD Scenarios',
     system: 'Aegis Platform',
-    shortDesc: 'Per-issue LLM .feature drafts auto-tagged @<KEY>',
+    shortDesc: 'Approved RTA + BDD prompt → accurate scenarios',
     detail:
-      'From the Release summary drill-down, engineers select scoped issues and generate editable per-issue Gherkin .feature drafts. Each scenario is automatically tagged with @<PARENT_KEY>, reviewed inline, and either saved inside Aegis or published directly as permanent TEST_CASE tickets (without polluting Fix Version scope).',
+      'Helps testers prepare accurate BDD scenarios for every issue whose RTA is planned. The AI (LLM) is fed the BDD authoring prompt together with the current requirement and the planned, approved RTA from Stage 01. Once created, testers can immediately execute them manually by adding them to the Execution module, or create Test tickets directly in Jira or In-House Work Items.',
     endpointOrClass: 'POST /api/v1/projects/{id}/test-design/commit-drafts',
-    payloadTitle: 'Generated BDD Contract',
-    payload: `@DSP-42
+    payloadTitle: 'Generated BDD Scenario Contract',
+    payload: `// Inputs: BDD Prompt + Requirement + Planned & Approved RTA
+@DSP-42
 Feature: Watchlist Screening Status Validation
 
-  @DSP-42 @SIT @automated
+  @DSP-42 @SIT
   Scenario: Flagged ISO 20022 payment routes to manual review
     Given a valid MX payment payload triggers a watchlist hit
     When the screening engine evaluates the transaction
-    Then status is recorded as "PENDING_REVIEW"`,
-    interviewerNote:
-      'Human-in-the-loop review before commit prevents hallucinated test cases from flooding Jira or the test repository, and supports source-aware 3-choice deletion.',
-  },
-  {
-    id: 'token',
-    step: '03',
-    title: 'Issue Scoped Token',
-    system: 'OpenAPI Contract',
-    shortDesc: 'SHA-256 project + user bound Bearer token',
-    detail:
-      'Users generate personal Execution Tokens from the Executions → Execution Tokens tab. Plaintext is shown exactly once; only the SHA-256 hash and prefix (aegis_tok_...) are stored in PostgreSQL and bound immutably to (project_id, user_id).',
-    endpointOrClass: 'ExecutionTokenAuthenticationFilter',
-    payloadTitle: 'Token Auth Context Check',
-    payload: `GET /api/v1/external/context
-Authorization: Bearer aegis_tok_********
+    Then status is recorded as "PENDING_REVIEW"
 
-200 OK
-{
-  "project": { "id": 1, "name": "DSP", "projectKey": "DSP" },
-  "user": { "id": 3, "username": "QA Engineer" },
-  "tokenId": 12
-}`,
+// Next step: Add to Execution Module (Manual) OR Create Test in Jira / In-House`,
     interviewerNote:
-      'Token scoping guarantees an external CI runner can never spoof another project or user ID, while supporting instant revocation and last_used_at auditing.',
+      'Chaining the approved RTA directly into BDD generation keeps scenarios anchored to approved scope, and human review prevents noisy tickets from flooding Jira.',
   },
   {
-    id: 'execute',
-    step: '04',
-    title: 'Run Automation Suite',
+    id: 'automation',
+    step: '03',
+    title: 'Automation',
     system: 'aegis-framework',
-    shortDesc: 'Zero-hook Playwright UI, API, DB & S3 runner',
+    shortDesc: 'External Playwright framework built to ease automation',
     detail:
-      'Consumer teams add aegis-core as a Maven dependency and wire two Cucumber ConcurrentEventListeners in their JUnit 5 Suite Runner. Scenarios execute seamlessly across browser UI (Playwright), REST APIs (Apache HttpClient 5), SQL databases (HikariCP), and AWS S3 — with full thread isolation.',
-    endpointOrClass: 'TestRunner -> AegisExecutionPublisherPlugin + AegisExtentCucumberPlugin',
-    payloadTitle: 'Zero-Hook JUnit 5 Suite Runner',
+      'Sits directly between BDD Scenario Design and Test Execution. Currently powered by the external aegis-framework built on Playwright to simplify end-to-end UI, REST API, SQL database, and AWS S3 automation — giving teams a fluent Java DSL, zero Cucumber hook boilerplate, and reusable cross-layer steps (covered in detail in the aegis-framework section below).',
+    endpointOrClass: 'aegis-core (Playwright · Cucumber 7 · JUnit 5 · HttpClient 5)',
+    payloadTitle: 'Zero-Hook Automation Wiring',
     payload: `@Suite
 @IncludeEngines("cucumber")
 @SelectClasspathResource("features")
@@ -295,49 +386,32 @@ Authorization: Bearer aegis_tok_********
 )
 public class TestRunner {}`,
     interviewerNote:
-      'Registering AegisExecutionPublisherPlugin BEFORE AegisExtentCucumberPlugin is intentional: it ensures soft-assertion failures propagate to Aegis before thread-local state is cleared.',
+      'Decoupling automation into a standalone reusable library keeps the execution layer clean — teams can run aegis-framework in CI or locally without tying scripts to the UI app.',
   },
   {
-    id: 'publish',
-    step: '05',
-    title: 'Stream Live Results',
+    id: 'execute',
+    step: '04',
+    title: 'Execute: Manual & Automation',
     system: 'OpenAPI Contract',
-    shortDesc: 'Lifecycle events, retries & stack traces',
+    shortDesc: 'Live token-posted runs, Jira sync & last-5 history',
     detail:
-      'As scenarios execute, AegisExecutionClient posts execution start, per-test start/finish, BDD step text, @story:/@ref: tag metadata, duration, and exception stack traces over the 5-endpoint OpenAPI 3.0.3 contract using Apache HttpClient 5 with report logging disabled.',
-    endpointOrClass: 'POST /api/v1/external/test/start & /test/finish',
-    payloadTitle: 'Live Test Finish Payload',
-    payload: `POST /api/v1/external/test/finish
-Authorization: Bearer aegis_tok_********
+      'Executes designed scenarios either manually directly in Aegis (storing results and syncing back to Jira if needed) or automatically via external frameworks like aegis-framework connecting with a dedicated Execution Token to post live results. Once finished, testers can create tests back into Jira / In-House as needed. Every test result displays its history from the last five executions so teams immediately see when a failure started or if it fails every release.',
+    endpointOrClass: 'Manual Execution + /api/v1/external/** (Bearer aegis_tok_...)',
+    payloadTitle: 'Live External Result + Last-5 History',
+    payload: `// Manual: Record directly in Aegis & sync back to Jira
+// Automation: Connect via dedicated Bearer aegis_tok_********
+
+POST /api/v1/external/test/finish
 {
   "testId": 105,
   "status": "FAILED",
-  "exception": "org.opentest4j.AssertionFailedError: Expected <CLOSED> but was <OPEN>\\n\\tat WatchlistSteps.verifyStatus(WatchlistSteps.java:42)"
-}`,
+  "exception": "AssertionFailedError: Expected <CLOSED> but was <OPEN>"
+}
+
+// Result View shows Last 5 Executions per Test Case:
+// [PASS] [PASS] [FAIL] [FAIL] [FAIL]  → Regression started 3 runs ago`,
     interviewerNote:
-      'Non-blocking failOnError=false default lets teams run local tests offline seamlessly, while CI pipelines can enforce strict publishing with a single runtime -D flag.',
-  },
-  {
-    id: 'history',
-    step: '06',
-    title: 'Aggregate & Govern',
-    system: 'Aegis Platform',
-    shortDesc: 'Retry rollups, last-5 trends & tracker actions',
-    detail:
-      'Aegis groups retries (Run 1 FAIL → Run 2 PASS) under a single logical execution_tests entry so dashboards count each test once by its latest result while retaining every attempt and stack trace. Failed items support execution-to-tracker and manual-from-failed follow-up actions.',
-    endpointOrClass: 'ExecutionService + ExecutionDetailPage',
-    payloadTitle: 'Finalized Execution Summary',
-    payload: `POST /api/v1/external/execution/finish
-{
-  "executionId": 2,
-  "status": "FINISHED",
-  "total": 24,
-  "passed": 23,
-  "failed": 1,
-  "retryRollup": "Latest attempt per unique scenario"
-}`,
-    interviewerNote:
-      'Separating logical test rows (execution_tests) from individual attempts (execution_test_runs) solves flaky-retry double counting and keeps historical trend queries fast.',
+      'Pairing live token-scoped ingestion with a last-5 execution history turns raw pass/fail counts into instant triage signal — spotting flaky tests and release-over-release regressions at a glance.',
   },
 ];
 

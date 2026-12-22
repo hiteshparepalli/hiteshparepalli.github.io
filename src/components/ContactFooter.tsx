@@ -31,8 +31,9 @@ export function ContactFooter() {
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base dark:text-slate-400">
               Happy to walk through the architecture of <strong className="font-semibold text-slate-900 dark:text-slate-200">Aegis Platform</strong>,{' '}
-              <strong className="font-semibold text-slate-900 dark:text-slate-200">aegis-framework</strong>, live demos, or
-              how AI-assisted tooling can accelerate enterprise engineering teams.
+              <strong className="font-semibold text-slate-900 dark:text-slate-200">aegis-framework</strong>,{' '}
+              <strong className="font-semibold text-slate-900 dark:text-slate-200">SRE Unified Quality Dashboards</strong>,
+              live demos, or how AI-assisted tooling can accelerate enterprise engineering teams.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
@@ -77,7 +78,7 @@ export function ContactFooter() {
 
         <div className="mt-10 flex flex-col items-center justify-between gap-2 text-xs text-slate-500 sm:flex-row dark:text-slate-500">
           <p>
-            © {new Date().getFullYear()} {PROFILE.name}. Built with React, TypeScript, Vite &amp; Tailwind CSS.
+            © {new Date().getFullYear()} {PROFILE.name}.
           </p>
           <p>Published via GitHub Pages · Sanitized examples only</p>
         </div>

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Check, CheckCircle2, Code2, Copy, Cpu, Sparkles, Terminal } from 'lucide-react';
+import { Check, Code2, Copy, Cpu, Sparkles, Terminal } from 'lucide-react';
 import { FRAMEWORK_CODE_TABS, FRAMEWORK_PILLARS } from '../data/portfolio';
 
 export function AegisFrameworkSection() {
@@ -28,10 +28,6 @@ export function AegisFrameworkSection() {
               <span className="inline-flex items-center gap-1.5 rounded-full border border-cyan-200 bg-cyan-50 px-3 py-1 text-xs font-semibold text-cyan-700 dark:border-cyan-500/30 dark:bg-cyan-500/10 dark:text-cyan-300">
                 <Cpu className="h-3.5 w-3.5" />
                 Flagship Solution 01
-              </span>
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700 dark:border-emerald-500/30 dark:bg-emerald-500/10 dark:text-emerald-300">
-                <CheckCircle2 className="h-3.5 w-3.5" />
-                v1.1 · 19/19 Core Tests · 3/3 BDD Scenarios Passing
               </span>
             </div>
             <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-white">
